@@ -13,6 +13,8 @@ A beginner-friendly Student Record Management System built using C programming a
 
 </details>---
 
+Github: https://github.com/vedikasurve30-max/Student-Record-Management-System/tree/main
+
 👋 Welcome to My Project!
 
 This repository contains a simple Student Record Management System developed using the C programming language.
